@@ -15,6 +15,9 @@ hide_title: true
 - **Journal Citation Reports** ([https://jcr.clarivate.com](https://jcr.clarivate.com/jcr/home))  
   purpose: Find the impact factor, quartile, and ranking of academic journals
 
+- **NTIS 국가과학기술지식정보서비스** ([https://www.ntis.go.kr](https://www.ntis.go.kr))  
+  purpose: Search Korean national R&D projects, funding information, and research outcomes
+
 ## Latex
 
 - **Detexify** ([https://detexify.kirelabs.org](https://detexify.kirelabs.org))  
