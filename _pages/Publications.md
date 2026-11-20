@@ -58,8 +58,6 @@ Various numerical schemes and analysis for the conservative Allen–Cahn equatio
 
 - <span style="color:#808080; font-weight: bold;"> Isotropic discretization of a mathematical model for dendritic growth without artificial curvature</span>. Seokjun Ham, **Soobin Kwak**, Xinpei Wu, Junseok Kim.
 
-- <span style="color:#808080; font-weight: bold;">Practical volume merging method for triply periodic minimal structures</span>. Seungyoon Kang, Yibao Li, **Soobin Kwak**, Yongho Choi, Junseok Kim.
-
 <div style="text-align: right; font-size: 0.9em; color: gray;">
 Last updated: {{ site.time | date: "%Y-%m-%d" }}
 </div>
