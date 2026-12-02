@@ -1,13 +1,13 @@
 # Comment / Uncomment => Ctrl + / #
-#- title: "
-#  authors: "
-#  journal: "
-#  volume: "
-#  year: "
-#  pages: "
-#  doi: "
-#  pdf: "
-#  published:
+#- title: ""
+#  authors: ""
+#  journal: ""
+#  volume: ""
+#  year: ""
+#  pages: ""
+#  doi: ""
+#  pdf: ""
+#  published: ""
 
 - title: "Periodic travelling wave solutions for a reaction-diffusion system on landscape fitted domains"
   authors: "Sangkwon Kim, Jintae Park, Chaeyoung Lee, Darae Jeong, Yongho Choi, <strong>Soobin Kwak</strong>, Junseok Kim"
@@ -841,6 +841,16 @@
   pdf: "CiCP_2025-0253"
   published: "2027. 03."
 
+- title: "Unconditionally maximum bound principle preserving algorithm for the 3D Allen–Cahn equation with a time-dependent logarithmic potential"
+  authors: "Sangkwon Kim, Juho Ma, Ke Zhang, <strong>Soobin Kwak</strong>, Junseok Kim"
+  journal: "Applied Numerical Mathematics"
+  volume: "233"
+  year: "2027"
+  pages: "24–36"
+  doi: "10.1016/j.apnum.2026.11.014"
+  pdf: "1-s2.0-S0168927426002552-main"
+  published: "2027. 03."
+
 - title: "Numerical simulation of a normalized time-fractional SUC epidemic model"
   authors: "Chaeyoung Lee, Jyoti, <strong>Soobin Kwak</strong>, Yunjae Nam, Hyundong Kim, Junseok Kim"
   journal: "Computer Methods in Biomechanics and Biomedical Engineering"
@@ -867,6 +877,6 @@
   volume: 
   year: "2027"
   pages: 
-  doi: 
+  doi: "10.1080/10255842.2026.2768441"
   pdf: 
-  published:
+  published: "2026. 11. (Early Access)"
